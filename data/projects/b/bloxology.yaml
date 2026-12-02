@@ -1,0 +1,11 @@
+version: 7
+name: bloxology
+display_name: Bloxology
+description: Bloxology is an interactive educational game designed for 6th-graders learning biology. It features multiple levels covering topics like animal migration, climate, and ecosystems. The game aims to enhance learning through a blend of digital and tactile experiences.
+websites:
+  - url: https://blog.bloxology.site
+social:
+  twitter:
+    - url: https://x.com/Bloxologysite
+github:
+  - url: https://github.com/Bloxology/bloxology.site
