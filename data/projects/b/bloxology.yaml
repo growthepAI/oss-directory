@@ -1,0 +1,11 @@
+version: 7
+name: bloxology
+display_name: Bloxology
+description: Bloxology is a multi-chain decentralized finance (DeFi) platform that aims to make DeFi tools accessible to everyone. It offers a unified interface for essential DeFi tools across multiple blockchain networks. The platform is built with a focus on security and user experience.
+websites:
+  - url: https://blog.bloxology.site
+social:
+  twitter:
+    - url: https://x.com/Bloxologysite
+github:
+  - url: https://github.com/Bloxology/bloxology.site
