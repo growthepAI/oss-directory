@@ -1,0 +1,11 @@
+version: 7
+name: bloxology
+display_name: Bloxology
+description: Bloxology is a blog that focuses on technology and development. It provides insights and information for those interested in the tech industry. The content aims to be informative and relevant to current trends.
+websites:
+  - url: https://blog.bloxology.site/
+social:
+  twitter:
+    - url: https://x.com/Bloxologysite
+github:
+  - url: https://github.com/Bloxology/bloxology.site
