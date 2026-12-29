@@ -1,0 +1,9 @@
+version: 7
+name: inknameservice
+display_name: Ink Name Service
+description: Ink Name Service (INS) is a naming protocol on Ink that lets users register permanent .ink names for a one-time fee and use them in place of wallet addresses. Name holders can set a primary name, manage an onchain profile and create subdomains. The integrated marketplace lets users list names for sale, make offers and trade names with other holders.
+websites:
+  - url: https://inknameservice.xyz
+social:
+  twitter:
+    - url: https://x.com/InkNameService
