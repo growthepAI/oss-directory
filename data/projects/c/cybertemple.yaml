@@ -1,0 +1,13 @@
+version: 7
+name: cybertemple
+display_name: CyberTemple
+description: Omnichain ERC-721 Monk NFT utility, provably fair Chainlink VRF donation rounds, and onchain tarot oracle across Ethereum, Base, and Arbitrum via LayerZero V2.
+websites:
+  - url: https://cybertemple.io
+social:
+  twitter:
+    - url: https://x.com/cybertemple_io
+  telegram:
+    - url: https://t.me/+mZ1fMeVuUi4xNWI9
+github:
+  - url: https://github.com/cybertemple-io
